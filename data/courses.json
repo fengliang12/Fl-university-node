@@ -1,0 +1,53 @@
+[
+  {
+    "id": "38f9ef04-e13f-4a58-a4c7-abfdfcecc02c",
+    "title": "web3",
+    "description": "描述",
+    "level": "初级",
+    "duration": "4周",
+    "price": 10,
+    "category": "Web3基础",
+    "instructor": "Anonymous",
+    "walletAddress": "0x17bB5dA1d792ED7f9Fb520d314e460f11F6F91d0",
+    "createdAt": "2025-09-04T10:33:56.531Z",
+    "updatedAt": "2025-09-04T10:35:41.454Z",
+    "students": 1,
+    "rating": 0,
+    "reviews": [],
+    "status": "active"
+  },
+  {
+    "id": "66e8268c-3928-4211-bba3-f08e780546ca",
+    "title": "web3",
+    "description": "描述",
+    "level": "初级",
+    "duration": "4周",
+    "price": 10,
+    "category": "Web3基础",
+    "instructor": "Anonymous",
+    "walletAddress": "0x17bb5da1d792ed7f9fb520d314e460f11f6f91d0",
+    "createdAt": "2025-09-04T10:58:50.632Z",
+    "updatedAt": "2025-09-04T13:48:15.857Z",
+    "students": 1,
+    "rating": 0,
+    "reviews": [],
+    "status": "active"
+  },
+  {
+    "id": "3b981256-4d5a-47aa-804a-d997da178a6b",
+    "title": "web3",
+    "description": "描述",
+    "level": "初级",
+    "duration": "4周",
+    "price": 10,
+    "category": "Web3基础",
+    "instructor": "Anonymous",
+    "walletAddress": "0x17bb5da1d792ed7f9fb520d314e460f11f6f91d0",
+    "createdAt": "2025-09-04T13:45:45.427Z",
+    "updatedAt": "2025-09-04T13:45:45.427Z",
+    "students": 0,
+    "rating": 0,
+    "reviews": [],
+    "status": "active"
+  }
+]

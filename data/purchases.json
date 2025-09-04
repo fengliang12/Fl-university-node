@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1d8a78ae-10b5-48d1-b803-93283149e8e8",
+    "courseId": "38f9ef04-e13f-4a58-a4c7-abfdfcecc02c",
+    "walletAddress": "0x444a7C561e7FB4BFfd9C4031d7BFB2B98Bb98CB5",
+    "transactionHash": "0x16f8d40e2788df28730e6f1881d6235b48ea54098bb5cb1f938ef3053e138dcc",
+    "paymentAmount": 10,
+    "purchaseDate": "2025-09-04T10:35:41.452Z",
+    "status": "completed"
+  },
+  {
+    "id": "6dd51f7a-7494-44f1-84c2-0533b1069fd0",
+    "courseId": "66e8268c-3928-4211-bba3-f08e780546ca",
+    "walletAddress": "0x444a7c561e7fb4bffd9c4031d7bfb2b98bb98cb5",
+    "transactionHash": "0x7e5db02f2c5ff751ecbece25103379bb8f7c0458046c5a0f1893d7d351a5b18f",
+    "paymentAmount": 10,
+    "purchaseDate": "2025-09-04T13:48:15.856Z",
+    "status": "completed"
+  }
+]

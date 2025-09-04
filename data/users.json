@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "walletAddress": "0x17bb5da1d792ed7f9fb520d314e460f11f6f91d0",
+    "createdAt": "2025-09-04T10:58:48.502Z",
+    "lastLoginAt": "2025-09-04T13:50:02.320Z"
+  },
+  {
+    "id": 2,
+    "walletAddress": "0x444a7c561e7fb4bffd9c4031d7bfb2b98bb98cb5",
+    "createdAt": "2025-09-04T13:47:11.147Z",
+    "lastLoginAt": "2025-09-04T13:49:29.018Z"
+  }
+]
